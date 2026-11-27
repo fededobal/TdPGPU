@@ -45,8 +45,8 @@ Ejercicios introductorios de CUDA. Consigna: [Practica-1---CUDA-basico.pdf](Prá
 
 Simulación de la difusión de calor en una grilla N×N, paralelizada con CUDA y comparada contra la versión secuencial de la cátedra.
 
-- **Consigna:** [Enunciado](TP%20final/Enunciado.pdf) · [Explicación del problema](TP%20final/Ejemplo-de-aplicaciones---Difusion-de-calor.pdf)
-- **Informe:** [Informe.pdf](TP%20final/Informe.pdf)
+- **Consigna:** [Enunciado](TP%20final/consigna/Enunciado.pdf) · [Explicación del problema](TP%20final/consigna/Ejemplo-de-aplicaciones---Difusion-de-calor.pdf)
+- **Informe:** [Informe.pdf](TP%20final/informe/Informe.pdf)
 - **Código:**
   - [Secuencial/](TP%20final/Secuencial/): algoritmo secuencial de la cátedra, con medición de tiempos
   - [difusion_calor_cuda.cu](TP%20final/Paralelo/difusion_calor_cuda.cu): versión CUDA con memoria compartida y accesos coalescentes

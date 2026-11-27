@@ -6,22 +6,24 @@ Simulación de la difusión de calor (ley de Fourier) en una grilla de N×N, par
 
 ```
 TP final/
-├── Enunciado.pdf              Consigna del TP
-├── Ejemplo-de-aplicaciones---Difusion-de-calor.pdf   Explicación del problema (de la cátedra)
-├── Informe.pdf                Informe entregado
+├── consigna/
+│   ├── Enunciado.pdf          Consigna del TP
+│   └── Ejemplo-de-aplicaciones---Difusion-de-calor.pdf   Explicación del problema (de la cátedra)
+├── informe/
+│   └── Informe.pdf            Informe entregado
 ├── Secuencial/                Algoritmo secuencial de la cátedra (con medición de tiempos)
 ├── Paralelo/
 │   ├── difusion_calor_cuda.cu           Versión CUDA (memoria compartida + coalescencia)
 │   ├── difusion_calor_cuda_streams.cu   Versión con un vector de streams
-│   ├── desarrollo/
-│   │   └── difusion_calor_cuda_dos_streams.cu   Versión anterior, con dos streams
-│   ├── c.cu                   Muestra las capacidades de la GPU
-│   └── show_blue2red.py       Visualización de los frames (de la cátedra)
+│   └── desarrollo/
+│       └── difusion_calor_cuda_dos_streams.cu   Versión anterior, con dos streams
 ├── scripts/
 │   ├── barrido_secuencial.sh  Barrido de parámetros de la versión secuencial
 │   ├── barrido_paralelo.sh    Barrido de parámetros de la versión CUDA
 │   ├── verificar_streams.sh   Verifica que los frames de la versión con streams sean idénticos
-│   └── comparar_frames.py     Compara los frames de dos simulaciones
+│   ├── comparar_frames.py     Compara los frames de dos simulaciones
+│   ├── show_blue2red.py       Visualización de los frames (de la cátedra)
+│   └── c.cu                   Muestra las capacidades de la GPU
 └── resultados/                CSV de los barridos
 ```
 
@@ -51,7 +53,7 @@ Los scripts de Python usan numpy y matplotlib. Se ejecutan desde la carpeta que 
 
 ```sh
 cd Paralelo
-python3 show_blue2red.py
+python3 ../scripts/show_blue2red.py
 python3 ../scripts/comparar_frames.py ../Secuencial/output_frames output_frames
 ```
 

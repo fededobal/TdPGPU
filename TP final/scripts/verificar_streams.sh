@@ -17,7 +17,7 @@ HOST="hexa"                      # alias de ~/.ssh/config
 REMOTO="gpu"                     # carpeta donde trabaja hexa-cuda.sh
 
 DIR="$(cd "$(dirname "$0")/.." && pwd)"     # carpeta TP final
-HEXA="$DIR/Paralelo/hexa-cuda.sh"
+HEXA="$DIR/scripts/hexa-cuda.sh"
 REFERENCIA="${REFERENCIA:-$DIR/Paralelo/desarrollo/difusion_calor_cuda_dos_streams.cu}"
 STREAMS="${STREAMS:-$DIR/Paralelo/difusion_calor_cuda_streams.cu}"
 
