@@ -14,12 +14,14 @@ cmake-build-*/
 # Fuentes LaTeX del informe: solo se versiona el PDF
 /TP final/informe/*
 !/TP final/informe/Informe.pdf
+/TP final/Híbrido/resumen-fuente/
 
 # Scripts que lanzan CUDA en Kaggle o en los clusters (lidi, hexa)
 /Prácticas/kaggle-cuda.sh
 /Prácticas/lidi-cuda.sh
 /TP final/scripts/hexa-cuda.sh
 /TP final/scripts/hexa-capabilities.sh
+/TP final/Híbrido/hexa-hibrido.sh
 
 # Archivos traídos de TdPGPU_fuera_del_repo (se guardan en local, no se versionan)
 /Prácticas/TP1/brick_sort
